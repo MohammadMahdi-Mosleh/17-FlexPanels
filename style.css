@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Story+Script&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Story Script", Arial, sans-serif;
+  color: white;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.panel1 {
+  background-image: url(img/pic1.jpg);
+}
+.panel2 {
+  background-image: url(img/pic2.jpg);
+}
+.panel3 {
+  background-image: url(img/pic3.jpg);
+}
+.panel4 {
+  background-image: url(img/pic4.jpg);
+}
+.panel5 {
+  background-image: url(img/pic5.jpg);
+}
+
+.panel h1 {
+  font-size: 3rem;
+}
+
+/*************************/
+/*       UN ACTIVE       */
+/*************************/
+.panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+  background-size: cover;
+  background-position: left;
+  background-repeat: no-repeat;
+  border-left: 1px solid white;
+  overflow: hidden;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+.panel span:nth-child(1) {
+  transform: translateY(-100%);
+}
+.panel span:nth-child(3) {
+  transform: translateY(+100%);
+}
+
+/**********************/
+/*       ACTIVE       */
+/**********************/
+.panel.active {
+  flex: 5;
+}
+
+.panel.active span:nth-child(1) {
+  transform: translateY(0);
+}
+.panel.active span:nth-child(3) {
+  transform: translateY(0);
+}
+
+/* .panel[data-column="1"] {background-image: url(img/pic1.jpg);}
+.panel[data-column="2"] {background-image: url(img/pic2.jpg);}
+.panel[data-column="3"] {background-image: url(img/pic3.jpg);}
+.panel[data-column="4"] {background-image: url(img/pic4.jpg);}
+.panel[data-column="5"] {background-image: url(img/pic5.jpg);} */
